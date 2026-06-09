@@ -1,0 +1,45 @@
+/* ✅ FULL PAGE BLACK BACKGROUND */
+body {
+  background: #000;
+  color: white;
+}
+
+/* ✅ WELCOME BOX */
+.welcome-box {
+  text-align: center;
+  padding: 20px;
+  background: #1c1c1c;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 10px;
+}
+
+.welcome-box h1 {
+  color: white;
+}
+
+.welcome-box p {
+  color: #ccc;
+}
+
+/* ✅ CAROUSEL */
+.my-carousel {
+  width: 80%;
+  margin: 20px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  background: black;
+}
+
+/* ✅ IMAGE SIZE */
+.carousel img {
+  height: 500px;
+  object-fit: cover;
+}
+
+/* ✅ TEXT ON IMAGE */
+.carousel-caption {
+  background: rgba(0,0,0,0.6);
+  padding: 10px;
+  border-radius: 10px;
+}

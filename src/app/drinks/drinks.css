@@ -1,0 +1,125 @@
+/* ✅ PAGE BACKGROUND (premium dark gradient) */
+:host {
+  display: block;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* ✅ HERO SECTION (top big images) */
+.hero-section {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+}
+
+/* ✅ BIG CARDS */
+.hero-card {
+  flex: 1;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+/* ✅ IMAGE */
+.hero-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+/* ✅ HOVER EFFECT (zoom) */
+.hero-card:hover img {
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+
+/* ✅ TEXT ON IMAGE */
+.hero-text {
+  position: absolute;
+  bottom: 15px;
+  left: 20px;
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  background: rgba(0,0,0,0.6);
+  padding: 8px 15px;
+  border-radius: 8px;
+}
+
+/* ✅ GRID CARDS SECTION */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 20px 30px 40px;
+}
+
+/* ✅ NORMAL CARD (GLASS EFFECT 🔥) */
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  color: white;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+/* ✅ HOVER EFFECT */
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* ✅ IMAGE */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* ✅ CARD BODY */
+.card-body {
+  padding: 15px;
+}
+
+/* ✅ TITLE */
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+/* ✅ PRICE */
+.price {
+  color: #ff4d4d;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* ✅ RATING */
+.rating {
+  background: green;
+  padding: 4px 10px;
+  border-radius: 6px;
+  float: right;
+  font-size: 14px;
+}
+
+/* ✅ BUTTON */
+.btn-order {
+  width: 100%;
+  background: linear-gradient(to right, #ff4d4d, #ff1a1a);
+  border: none;
+  padding: 10px;
+  color: white;
+  border-radius: 8px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+/* ✅ BUTTON HOVER */
+.btn-order:hover {
+  background: #ff0000;
+}
